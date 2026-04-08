@@ -1,0 +1,13 @@
+# CBS WhatsApp Manager - Dependências para Streamlit Cloud Deploy
+
+# Core libraries
+streamlit>=1.28.0
+pandas>=1.5.0
+openpyxl>=3.1.0
+xlrd>=2.0.0
+
+# Para leitura de diferentes formatos de arquivo
+chardet>=5.0.0
+
+# Utilities
+python-dateutil>=2.8.0
